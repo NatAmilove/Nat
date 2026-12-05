@@ -80,3 +80,5 @@ Pole `version` pozwoli na migracje danych w kolejnych etapach.
 
 - **Etap 2:** Dom (pomieszczenia, wariant minimum, częściowe wykonanie), Gotowanie (plan obiadów, biblioteka dań, lista zakupów), Praca i projekty, rozbudowany Odpoczynek.
 - **Etap 3:** powtarzalne rutyny, domownicy, lepsze wyszukiwanie, eksport i kopia zapasowa (JSON).
+
+Decyzje i otwarte pytania (m.in. synchronizacja przez własny serwer): [`docs/DECYZJE.md`](docs/DECYZJE.md).
